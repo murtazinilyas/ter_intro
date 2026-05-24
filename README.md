@@ -125,6 +125,7 @@ keep_locally (Boolean) If true, then the Docker image won't be deleted on destro
 ### Решение 2
 
 Код terraform [task2](https://github.com/murtazinilyas/ter_intro/tree/main/task2)
+
 ![2](https://github.com/murtazinilyas/ter_intro/blob/main/screenshots/t2.png)
 
 ### Задание 3*
@@ -132,21 +133,8 @@ keep_locally (Boolean) If true, then the Docker image won't be deleted on destro
 2. Попробуйте выполнить тот же код с помощью ```tofu apply```, а не terraform apply.
 ------
 
-### Правила приёма работы
+### Решение 3
 
-Домашняя работа оформляется в отдельном GitHub-репозитории в файле README.md.   
-Выполненное домашнее задание пришлите ссылкой на .md-файл в вашем репозитории.
+![3-1](https://github.com/murtazinilyas/ter_intro/blob/main/screenshots/t3-1.png)
 
-### Критерии оценки
-
-Зачёт ставится, если:
-
-* выполнены все задания,
-* ответы даны в развёрнутой форме,
-* приложены соответствующие скриншоты и файлы проекта,
-* в выполненных заданиях нет противоречий и нарушения логики.
-
-На доработку работу отправят, если:
-
-* задание выполнено частично или не выполнено вообще,
-* в логике выполнения заданий есть противоречия и существенные недостатки. 
+![3-2](https://github.com/murtazinilyas/ter_intro/blob/main/screenshots/t3-2.png)
