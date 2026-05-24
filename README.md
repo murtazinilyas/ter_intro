@@ -47,7 +47,7 @@ resource "docker_container" "_nginx" {
   name  = "example_${random_password.random_string.result}"
 ```
 
-![1-1]()
+![1-1](https://github.com/murtazinilyas/ter_intro/blob/main/screenshots/t1-1.png)
 
 ---
 
@@ -64,7 +64,7 @@ resource "docker_container" "_nginx" {
 
 Ключом `-auto-approve` можно нечаянно снести нужный нам ресурс. Пригодиться он может в CI/CD-пайплайнах, сценариях автомасштабирования, одноразовой инициализации инфраструктуры или после проверки конфигурации командой `terraform plan`.
 
-![1-2]()
+![1-2](https://github.com/murtazinilyas/ter_intro/blob/main/screenshots/t1-2.png)
 
 ---
 
@@ -120,8 +120,12 @@ keep_locally (Boolean) If true, then the Docker image won't be deleted on destro
       - "MYSQL_PASSWORD=${...}"
       - MYSQL_ROOT_HOST="%"
 ```
-
 6. Зайдите на вашу ВМ , подключитесь к контейнеру и проверьте наличие секретных env-переменных с помощью команды ```env```. Запишите ваш финальный код в репозиторий.
+
+### Решение 2
+
+Код terraform [task2](https://github.com/murtazinilyas/ter_intro/tree/main/task2)
+![2](https://github.com/murtazinilyas/ter_intro/blob/main/screenshots/t2.png)
 
 ### Задание 3*
 1. Установите [opentofu](https://opentofu.org/)(fork terraform с лицензией Mozilla Public License, version 2.0) любой версии
