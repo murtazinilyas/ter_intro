@@ -53,7 +53,6 @@ resource "yandex_compute_instance" "sdvps-ter-mia" {
       "sudo apt update",
       "sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin",
       "sudo usermod -aG docker user",
-      "newgrp docker",
       "sudo systemctl enable docker",
       "sudo systemctl start docker"
       ]
